@@ -1,0 +1,36 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Test Face",
+            "type": "python",
+            "request": "launch",
+            "program": "${file}",
+            "console": "integratedTerminal",
+            "justMyCode": true,
+            "args": [
+                "./images/angelina_jolie.jpg",
+                "./images/barack_obama.jpg",
+                "./results/testFace.gif",
+                "--gif"
+            ]
+        },
+        {
+            "name": "Test Car",
+            "type": "python",
+            "request": "launch",
+            "program": "${file}",
+            "console": "integratedTerminal",
+            "justMyCode": true,
+            "args": [
+                "./images/080.jpg",
+                "./images/789.jpg",
+                "./results/testCar.gif",
+                "--gif"
+            ]
+        }
+    ]
+}
